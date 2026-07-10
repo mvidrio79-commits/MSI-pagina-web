@@ -478,16 +478,22 @@
         <div class="contact-line"><div class="k mono">Correo</div><div class="v">[pendiente]</div></div>
         <div class="contact-line"><div class="k mono">Ubicación</div><div class="v">[pendiente]</div></div>
       </div>
-      <form onsubmit="event.preventDefault();">
+      <form id="contact-form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contacto">
+        <p style="display:none;">
+          <label>No llenar este campo: <input name="bot-field"></label>
+        </p>
         <label>Nombre</label>
-        <input type="text" placeholder="Su nombre">
+        <input type="text" name="nombre" placeholder="Su nombre" required>
         <label>Empresa</label>
-        <input type="text" placeholder="Nombre de su empresa">
+        <input type="text" name="empresa" placeholder="Nombre de su empresa">
         <label>Correo</label>
-        <input type="email" placeholder="correo@empresa.com">
+        <input type="email" name="correo" placeholder="correo@empresa.com" required>
         <label>Mensaje</label>
-        <textarea placeholder="Describa el servicio que necesita"></textarea>
+        <textarea name="mensaje" placeholder="Describa el servicio que necesita" required></textarea>
         <button type="submit" class="btn btn-primary plate" style="margin-top:6px;">Enviar solicitud</button>
+        <p id="form-status" style="display:none; color:var(--arc); font-size:13px; margin-top:4px;">¡Gracias! Recibimos su mensaje, le responderemos pronto.</p>
+        <p id="form-error" style="display:none; color:#b3261e; font-size:13px; margin-top:4px;">Hubo un problema al enviar. Intenta de nuevo o escríbenos por WhatsApp.</p>
       </form>
     </div>
   </div>
@@ -526,6 +532,25 @@ document.addEventListener('DOMContentLoaded', function () {
     items.forEach(function (el) { observer.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  var form = document.getElementById('contact-form');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new FormData(form);
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(data).toString()
+      }).then(function () {
+        form.reset();
+        form.style.display = 'none';
+        document.getElementById('form-status').style.display = 'block';
+      }).catch(function () {
+        document.getElementById('form-error').style.display = 'block';
+      });
+    });
   }
 });
 </script>
