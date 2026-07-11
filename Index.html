@@ -15,9 +15,9 @@
     --signal:#2fa8f0;
     --arc:#1c7fc0;
     --plate:#132437;
-    --steel:#5b6b7c;
+    --steel:#00050b;
     --steel-line: rgba(10,58,104,0.14);
-    --card-shadow: 0 2px 10px rgba(10,58,104,0.07);
+    --card-shadow: 0 2px 10px rgba(84, 150, 211, 0.07);
     --radius-cut: 14px;
   }
   *{box-sizing:border-box;}
@@ -73,7 +73,7 @@
   /* ---------- header ---------- */
   header{
     position:sticky; top:0; z-index:50;
-    background:rgba(255,255,255,0.88);
+    background:rgba(77, 199, 255, 0.88);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--steel-line);
   }
@@ -111,6 +111,20 @@
     position:relative;
     overflow:hidden;
   }
+  .hero-photo{
+  position:absolute; inset:-50px;
+  background-size:cover;
+  background-position:center;
+  filter:blur(-1px) saturate(1.20);
+  transform:scale(1);
+  z-index:0;
+}
+.hero-overlay{
+  position:absolute; inset:0;
+  background:linear-gradient(50deg, rgb(75, 181, 242) 0%, rgba(255,255,255,0.88) 40%, rgba(238,243,248,0.82) 100%);
+  z-index:1;
+}
+.hero .hero-grid{position:relative; z-index:2;}
   .hero-grid{
     display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:center;
   }
@@ -130,13 +144,12 @@
   .hero-ctas{display:flex; gap:16px;}
   .hero-visual{
     position:relative;
-    background:var(--panel);
     padding:48px;
     display:flex; align-items:center; justify-content:center;
     min-height:340px;
     box-shadow:var(--card-shadow);
   }
-  .hero-visual img{width:100%; max-width:380px;}
+  .hero-visual img{width:250%; max-width:450px;}
   .corner-mark{
     position:absolute; width:22px; height:22px;
     border-color:var(--signal); opacity:0.7;
@@ -265,6 +278,7 @@
   footer{
     border-top:1px solid var(--steel-line);
     padding:40px 0;
+    background:rgba(77, 199, 255, 0.88);
   }
   .footer-wrap{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;}
   .footer-links{display:flex; gap:24px; font-size:13px; color:var(--steel);}
@@ -275,9 +289,9 @@
   .wa-float{
     position:fixed; bottom:26px; right:26px; z-index:60;
     width:56px; height:56px;
-    background:linear-gradient(135deg, var(--signal), #1c7fc0);
+    background:#2eb737;
     display:flex; align-items:center; justify-content:center;
-    box-shadow:0 8px 24px rgba(47,168,240,0.35);
+    box-shadow:0 4px 10px rgba(16, 212, 62, 0.35);
   }
 
   /* ---------- scroll reveal ---------- */
@@ -350,9 +364,11 @@
 </header>
 
 <section class="hero blueprint">
+  <div class="hero-photo" style="background-image:url('images/hero-bg.jpg');"></div>
+  <div class="hero-overlay"></div>
   <div class="container hero-grid">
-    <div>
-      <div class="eyebrow mono">MSI // INDUSTRIAL</div>
+    <div> 
+      <div class="eyebrow mono">MSI - MATERIALES Y SERVICIOS INDUSTRIALES</div>
       <h1>Mantenimiento y fabricación industrial <span>de precisión</span></h1>
       <p class="lead">Soluciones de mantenimiento, soldadura y fabricación de piezas para plantas e instalaciones industriales, con los estándares de calidad y seguridad que su operación requiere.</p>
       <div class="hero-ctas">
@@ -372,9 +388,9 @@
   <div class="container trust-wrap">
     <p class="trust-statement">[Aquí va una frase corta de respaldo — ej. "Más de <strong>X años</strong> resolviendo el mantenimiento de plantas industriales en la región."]</p>
     <div class="capability-list">
-      <div class="cap"><span>✓</span> Personal certificado</div>
-      <div class="cap"><span>✓</span> Respuesta rápida</div>
-      <div class="cap"><span>✓</span> Cobertura regional</div>
+      <div class="cap"><span>✓</span>una ventaja de tu empresa</div>
+      <div class="cap"><span>✓</span> una ventaja de tu empresa</div>
+      <div class="cap"><span>✓</span> una ventaja de tu empresa</div>
     </div>
   </div>
 </section>
@@ -420,7 +436,7 @@
     <div class="section-head reveal">
       <div class="eyebrow mono">SECTORES</div>
       <h2>A quién servimos</h2>
-      <p>Brindamos soporte industrial a distintos sectores productivos. [Ajustar esta lista según los sectores reales que atiende la empresa.]</p>
+      <p>a que sectores le trabajas, puse opciones, solo para darnos la idea </p>
     </div>
     <div class="sectors-wrap">
       <div class="sector-chip plate reveal"><span class="ico">🚗</span> Automotriz</div>
@@ -439,14 +455,14 @@
   <div class="container about-grid">
     <div class="about-text reveal">
       <div class="eyebrow mono">NOSOTROS</div>
-      <h2 style="font-size:30px; margin-bottom:18px;">Respaldo técnico para su operación</h2>
-      <p>[Aquí va la historia de la empresa: cuándo inicia operaciones, qué la distingue, y a qué industrias sirve — pendiente de confirmar con el cliente.]</p>
+      <h2 style="font-size:30px; margin-bottom:18px;">Respaldo de la empresa, o seaaa, trabajos hechos</h2>
+      <p>[Aquí va la historia de la empresa: cuándo inicia operaciones, qué la distingue, y a qué industrias sirve.]</p>
       <p>[Espacio para mencionar capacidad instalada, talleres, equipo y alcance geográfico.]</p>
     </div>
     <div class="cert-grid reveal">
-      <div class="cert plate"><div class="code mono">ISO</div><div class="title">Certificación de calidad</div></div>
-      <div class="cert plate"><div class="code mono">SST</div><div class="title">Seguridad industrial</div></div>
-      <div class="cert plate"><div class="code mono">AWS</div><div class="title">Soldadura certificada</div></div>
+      <div class="cert plate"><div class="code mono">ISO</div><div class="title">aqui podemos poner informacion adicional</div></div>
+      <div class="cert plate"><div class="code mono">SST</div><div class="title">info</div></div>
+      <div class="cert plate"><div class="code mono">AWS</div><div class="title">info</div></div>
     </div>
   </div>
 </section>
@@ -459,9 +475,9 @@
       <p>Espacio reservado para fotografías reales de proyectos completados — antes/después, piezas fabricadas y trabajos en planta.</p>
     </div>
     <div class="projects-grid">
-      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 01</span><div class="ph">Imagen pendiente</div></div>
-      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 02</span><div class="ph">Imagen pendiente</div></div>
-      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 03</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">trabajo 1</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">trabajo 2</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">trabajo 3</span><div class="ph">Imagen pendiente</div></div>
     </div>
   </div>
 </section>
@@ -474,8 +490,8 @@
         <h2>Cotice su próximo proyecto</h2>
         <p>Cuéntenos qué necesita y le responderemos con una propuesta técnica y económica.</p>
         <div class="contact-line"><div class="k mono">Teléfono</div><div class="v">[pendiente]</div></div>
-        <div class="contact-line"><div class="k mono">WhatsApp</div><div class="v">[pendiente]</div></div>
-        <div class="contact-line"><div class="k mono">Correo</div><div class="v">[pendiente]</div></div>
+        <div class="contact-line"><div class="k mono">WhatsApp</div><div class="v">+52 446 4788</div></div>
+        <div class="contact-line"><div class="k mono">Correo</div><div class="v">msi.industrialgr@gmail.com</div></div>
         <div class="contact-line"><div class="k mono">Ubicación</div><div class="v">[pendiente]</div></div>
       </div>
       <form id="contact-form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
