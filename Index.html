@@ -107,7 +107,7 @@
 
   /* ---------- hero ---------- */
   .hero{
-    padding:96px 0 64px;
+    padding:186px 0 100px;
     position:relative;
     overflow:hidden;
   }
@@ -115,13 +115,13 @@
     position:absolute; inset:-20px;
     background-size:cover;
     background-position:center;
-    filter:blur(6px) saturate(1.05);
-    transform:scale(1.06);
+    filter:blur(-25px) saturate(1);
+    transform:scale(1);
     z-index:0;
   }
   .hero-overlay{
     position:absolute; inset:0;
-    background:linear-gradient(115deg, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.88) 40%, rgba(238,243,248,0.82) 100%);
+    background:linear-gradient(115deg, rgba(255, 255, 255, 0.94) 0%, rgba(255,255,255,0.88) 10%, rgba(238,243,248,0.82) 20%);
     z-index:1;
   }
   .hero .hero-grid{position:relative; z-index:2;}
@@ -144,13 +144,12 @@
   .hero-ctas{display:flex; gap:16px;}
   .hero-visual{
     position:relative;
-    background:var(--panel);
     padding:48px;
     display:flex; align-items:center; justify-content:center;
     min-height:340px;
     box-shadow:var(--card-shadow);
   }
-  .hero-visual img{width:100%; max-width:380px;}
+  .hero-visual img{width:200%; max-width:450px;}
   .corner-mark{
     position:absolute; width:22px; height:22px;
     border-color:var(--signal); opacity:0.7;
@@ -402,7 +401,7 @@
 
 <section class="trust-band">
   <div class="container trust-wrap">
-    <p class="trust-statement">[Aquí va una frase corta de respaldo — ej. "Más de <strong>X años</strong> resolviendo el mantenimiento de plantas industriales en la región."]</p>
+    <p class="trust-statement">"Soluciones confiables para</strong> tu industria"</p>
     <div class="capability-list">
       <div class="cap"><span>✓</span> Personal certificado</div>
       <div class="cap"><span>✓</span> Respuesta rápida</div>
@@ -440,6 +439,18 @@
       <div class="service-card plate reveal">
         <div class="icon">📋</div>
         <h3>Diagnóstico e inspección</h3>
+        <p>Evaluación técnica de equipos e infraestructura para planear intervenciones oportunas.</p>
+        <div class="more">Más información →</div>
+      </div>
+       <div class="service-card plate reveal">
+        <div class="icon">📋</div>
+        <h3>otro</h3>
+        <p>Evaluación técnica de equipos e infraestructura para planear intervenciones oportunas.</p>
+        <div class="more">Más información →</div>
+      </div>
+       <div class="service-card plate reveal">
+        <div class="icon">📋</div>
+        <h3>otro</h3>
         <p>Evaluación técnica de equipos e infraestructura para planear intervenciones oportunas.</p>
         <div class="more">Más información →</div>
       </div>
@@ -484,14 +495,16 @@
   <div class="container">
     <div class="mv-grid">
       <div class="mv-card plate reveal">
-        <div class="mv-icon">🎯</div>
         <h3>Misión</h3>
-        <p>[Espacio para la misión de la empresa: qué hacen, para quién, y qué los distingue al hacerlo — pendiente de confirmar con el cliente.]</p>
+        <p>Brindar soluciones integrales en mantenimiento electromecánico, soldadura y pintura con atención personalizada y resultados confiables para pequeñas y medianas empresas. </p>
       </div>
       <div class="mv-card plate reveal">
-        <div class="mv-icon">🔭</div>
         <h3>Visión</h3>
-        <p>[Espacio para la visión: hacia dónde quiere llegar la empresa a futuro — pendiente de confirmar con el cliente.]</p>
+        <p>Consolidarse como una empresa reconocida regionalmente por su calidad, compromiso y responsabilidad técnica. </p>
+      </div>
+      <div class="mv-card plate reveal">
+        <h3>Valores</h3>
+        <p>Responsabilidad, honestidad, calidad, puntualidad, compromiso y seguridad. </p>
       </div>
     </div>
   </div>
@@ -508,6 +521,9 @@
       <div class="project-card plate reveal"><span class="tag mono">PROYECTO 01</span><div class="ph">Imagen pendiente</div></div>
       <div class="project-card plate reveal"><span class="tag mono">PROYECTO 02</span><div class="ph">Imagen pendiente</div></div>
       <div class="project-card plate reveal"><span class="tag mono">PROYECTO 03</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 04</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 05</span><div class="ph">Imagen pendiente</div></div>
+      <div class="project-card plate reveal"><span class="tag mono">PROYECTO 06</span><div class="ph">Imagen pendiente</div></div>
     </div>
   </div>
 </section>
@@ -519,9 +535,9 @@
         <div class="eyebrow mono">CONTACTO</div>
         <h2>Cotice su próximo proyecto</h2>
         <p>Cuéntenos qué necesita y le responderemos con una propuesta técnica y económica.</p>
-        <div class="contact-line"><div class="k mono">Teléfono</div><div class="v">[pendiente]</div></div>
-        <div class="contact-line"><div class="k mono">WhatsApp</div><div class="v">[pendiente]</div></div>
-        <div class="contact-line"><div class="k mono">Correo</div><div class="v">[pendiente]</div></div>
+        <div class="contact-line"><div class="k mono">Teléfono</div><div class="v">+52 446 142 4788</div></div>
+        <div class="contact-line"><div class="k mono">WhatsApp</div><div class="v">446 142 4788</div></div>
+        <div class="contact-line"><div class="k mono">Correo</div><div class="v">msi.industrialgr@gmail.com</div></div>
         <div class="contact-line"><div class="k mono">Ubicación</div><div class="v">[pendiente]</div></div>
       </div>
       <form id="contact-form" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
