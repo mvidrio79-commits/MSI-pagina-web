@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Nombre del proyecto] · MSI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#ffffff; --panel:#eef3f8; --panel-2:#e3ecf5; --navy:#0a3a68; --signal:#2fa8f0;
+    --arc:#1c7fc0; --plate:#132437; --steel:#5b6b7c; --steel-line: rgba(10,58,104,0.14);
+    --card-shadow: 0 2px 10px rgba(10,58,104,0.07);
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--void); color:var(--plate); font-family:'Inter',sans-serif; line-height:1.7;}
+  .container{max-width:900px; margin:0 auto; padding:0 28px;}
+  a{color:inherit;}
+  header{padding:20px 0; border-bottom:1px solid var(--steel-line);}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit;}
+  .brand-name{font-family:'Oswald',sans-serif; font-weight:600; letter-spacing:0.06em; font-size:15px;}
+
+  main{padding:56px 0 96px;}
+  .back-link{display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:600; color:var(--arc); text-decoration:none; margin-bottom:28px;}
+
+  .eyebrow{font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--arc); font-weight:600; letter-spacing:0.08em; margin-bottom:10px;}
+  h1{font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:34px; color:var(--navy); margin:0 0 18px; line-height:1.15;}
+
+  .meta-row{display:flex; flex-wrap:wrap; gap:28px; margin-bottom:36px; padding:20px 0; border-top:1px solid var(--steel-line); border-bottom:1px solid var(--steel-line);}
+  .meta-item .k{font-family:'JetBrains Mono',monospace; font-size:10px; color:var(--steel); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:4px;}
+  .meta-item .v{font-size:14px; color:var(--plate); font-weight:600;}
+
+  .cover{
+    background:var(--panel); box-shadow:var(--card-shadow);
+    aspect-ratio:16/9; display:flex; align-items:center; justify-content:center;
+    color:var(--steel); font-size:13px; margin-bottom:36px;
+  }
+
+  h2{font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:18px; color:var(--navy); margin:36px 0 12px; letter-spacing:0.03em;}
+  p{font-size:15px; color:#33404d; margin:0 0 14px;}
+  ul{padding-left:20px; margin:0 0 14px;}
+  li{font-size:15px; color:#33404d; margin-bottom:8px;}
+
+  .gallery{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:20px;}
+  .gallery .ph{
+    background:var(--panel); box-shadow:var(--card-shadow);
+    aspect-ratio:4/3; display:flex; align-items:center; justify-content:center;
+    color:var(--steel); font-size:12px;
+  }
+
+  .cta-box{
+    background:linear-gradient(135deg, var(--panel-2), var(--panel));
+    box-shadow:var(--card-shadow);
+    padding:36px; margin-top:48px; text-align:center;
+  }
+  .cta-box p{margin-bottom:18px;}
+  .btn-primary{
+    display:inline-block; background:linear-gradient(135deg, var(--signal), #1c7fc0);
+    color:#04121f; text-decoration:none; font-weight:600; font-size:13px;
+    text-transform:uppercase; letter-spacing:0.06em; padding:12px 26px;
+  }
+
+  footer{border-top:1px solid var(--steel-line); padding:24px 0; text-align:center; font-size:12px; color:var(--steel);}
+
+  @media (max-width:700px){
+    .gallery{grid-template-columns:repeat(2,1fr);}
+    h1{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a class="brand" href="index.html">
+      <span class="brand-name">MSI · MATERIALES Y SERVICIOS INDUSTRIALES</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <a class="back-link" href="index.html#proyectos">← Volver a proyectos</a>
+
+    <div class="eyebrow">CASO DE ÉXITO</div>
+    <h1>[Nombre del proyecto]</h1>
+
+    <div class="meta-row">
+      <div class="meta-item">
+        <div class="k">Cliente / sector</div>
+        <div class="v">[Pendiente]</div>
+      </div>
+      <div class="meta-item">
+        <div class="k">Servicio realizado</div>
+        <div class="v">[Pendiente — ej. Mantenimiento / Soldadura / Instalación]</div>
+      </div>
+      <div class="meta-item">
+        <div class="k">Ubicación</div>
+        <div class="v">[Pendiente]</div>
+      </div>
+    </div>
+
+    <div class="cover">Foto principal del proyecto (pendiente)</div>
+
+    <h2>problema</h2>
+    <p>[qué necesitaba el cliente y cuál era el problema a resolver.]</p>
+
+    <h2>Lo que hicimos</h2>
+    <p>[Describe el trabajo realizado.]</p>
+    <ul>
+      <li>[Proceso]</li>
+      <li>[Proceso]</li>
+      <li>[Proceso]</li>
+    </ul>
+
+    <h2>Resultado</h2>
+    <p>[Describe el resultado final, antes y despues y asi je.]</p>
+
+    <h2>Galería</h2>
+    <div class="gallery">
+      <div class="ph">Foto 1</div>
+      <div class="ph">Foto 2</div>
+      <div class="ph">Foto 3</div>
+    </div>
+
+    <div class="cta-box">
+      <p>¿Tienes un proyecto similar en mente?</p>
+      <a class="btn-primary" href="index.html#contacto">Solicitar cotización</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  © 2026 MSI — Materiales y Servicios Industriales
+</footer>
+
+</body>
+</html>
