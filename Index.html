@@ -73,7 +73,7 @@
   /* ---------- header ---------- */
   header{
     position:sticky; top:0; z-index:50;
-    background:rgba(255,255,255,0.88);
+    background:rgba(3, 20, 59, 0.88);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--steel-line);
   }
@@ -85,10 +85,10 @@
   .brand img{height:44px; width:auto;}
   .brand-text{line-height:1.05;}
   .brand-text .name{font-family:'Oswald',sans-serif; font-weight:600; font-size:15px; letter-spacing:0.06em;}
-  .brand-text .sub{font-size:10px; color:var(--steel); letter-spacing:0.12em;}
+  .brand-text .sub{font-size:10px; color:var(--void); letter-spacing:0.12em;}
   nav.links{display:flex; gap:32px; font-size:14px; font-weight:500;}
-  nav.links a{color:var(--plate); opacity:0.85; transition:opacity .2s, color .2s;}
-  nav.links a:hover{opacity:1; color:var(--arc);}
+  nav.links a{color:var(--void); opacity:0.85; transition:opacity .2s, color .2s;}
+  nav.links a:hover{opacity:1; color:var(--void);}
   .btn{
     display:inline-flex; align-items:center; gap:8px;
     padding:12px 22px; font-weight:600; font-size:13px;
@@ -96,7 +96,7 @@
     cursor:pointer; border:none;
   }
   .btn-primary{
-    background:linear-gradient(135deg, var(--signal), #1c7fc0);
+    background:linear-gradient(135deg, var(--signal), #d6e3ec);
     color:#04121f;
   }
   .btn-ghost{
@@ -203,20 +203,20 @@
     display:grid; grid-template-columns:repeat(4,1fr); gap:20px;
   }
   .service-card{
-    background:var(--panel);
+    background:var(--navy);
     padding:32px 26px;
     box-shadow:var(--card-shadow);
-    transition:transform .25s ease, background .25s ease, box-shadow .25s ease;
+    transition:transform .50s ease, background .25s ease, box-shadow .25s ease;
   }
-  .service-card:hover{transform:translateY(-4px); background:var(--panel-2); box-shadow:0 8px 20px rgba(10,58,104,0.12);}
+  .service-card:hover{transform:translateY(-4px); background:var(--arc); box-shadow:0 8px 20px rgba(10,58,104,0.12);}
   .service-card .icon{
     width:44px; height:44px; margin-bottom:22px;
     display:flex; align-items:center; justify-content:center;
     background:rgba(47,168,240,0.12);
-    color:var(--signal);
+    color:var(--void);
   }
-  .service-card h3{font-size:17px; color:var(--plate); font-weight:600; margin-bottom:10px; text-transform:none; letter-spacing:0;}
-  .service-card p{font-size:13.5px; color:var(--steel); line-height:1.6; margin:0 0 18px;}
+  .service-card h3{font-size:17px; color:var(--void); font-weight:600; margin-bottom:10px; text-transform:none; letter-spacing:0;}
+  .service-card p{font-size:13.5px; color:var(--void); line-height:1.6; margin:0 0 18px;}
   .service-card .more{font-size:12px; color:var(--arc); font-weight:600; text-transform:uppercase; letter-spacing:0.08em;}
 
   /* ---------- about ---------- */
@@ -250,11 +250,12 @@
 
   /* ---------- proyectos ---------- */
   .projects-grid{
-    display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
+    display:grid; grid-template-columns:repeat(2,15fr); gap:25px;
+
   }
   .project-card{
     background:var(--panel);
-    aspect-ratio:4/3;
+    aspect-ratio:3/2;
     display:flex; align-items:center; justify-content:center;
     position:relative; overflow:hidden;
     box-shadow:var(--card-shadow);
@@ -269,7 +270,7 @@
   .project-more{
   position:absolute; left:0; right:0; bottom:0;
   padding:12px 16px;
-  background:rgba(10,58,104,0.85);
+  background:rgba(3, 20, 59, 0.88);;
   color:#fff; text-decoration:none;
   font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:0.05em;
   display:flex; align-items:center; justify-content:space-between;
@@ -280,25 +281,25 @@
   .project-card .ph{color:var(--steel); font-size:12px; text-align:center;}
   .project-card .tag{
     position:absolute; top:16px; left:16px;
-    font-size:10px; color:#fff; background:rgba(10,58,104,0.85); padding:6px 10px;
+    font-size:10px; color:#fff; background:rgba(3, 20, 59, 0.88);; padding:6px 10px;
   }
 
   /* ---------- contacto ---------- */
   .contact-panel{
-    background:linear-gradient(135deg, var(--panel-2), var(--panel));
+    background:rgba(3, 20, 59, 0.88);
     padding:56px;
     display:grid; grid-template-columns:1fr 1fr; gap:56px;
     box-shadow:var(--card-shadow);
   }
-  .contact-info h2{font-size:26px; color:var(--plate); margin-bottom:16px;}
-  .contact-info p{color:var(--steel); font-size:14px; line-height:1.6; margin-bottom:28px;}
+  .contact-info h2{font-size:26px; color:var(--void); margin-bottom:16px;}
+  .contact-info p{color:var(--void); font-size:14px; line-height:1.6; margin-bottom:28px;}
   .contact-line{display:flex; gap:12px; align-items:flex-start; margin-bottom:18px; font-size:14px;}
-  .contact-line .k{color:var(--steel); min-width:96px; font-size:11px; text-transform:uppercase; letter-spacing:0.08em; padding-top:2px;}
-  .contact-line .v{color:var(--plate);}
+  .contact-line .k{color:var(--void); min-width:96px; font-size:11px; text-transform:uppercase; letter-spacing:0.08em; padding-top:2px;}
+  .contact-line .v{color:var(--void);}
   form{display:flex; flex-direction:column; gap:14px;}
   form input, form textarea{
     background:#ffffff;
-    border:1px solid var(--steel-line);
+    border:1px solid var(--void);
     color:var(--plate);
     padding:14px 16px;
     font-family:'Inter',sans-serif;
@@ -306,17 +307,18 @@
   }
   form input:focus, form textarea:focus{outline:2px solid var(--signal); outline-offset:1px;}
   form textarea{resize:vertical; min-height:110px;}
-  form label{font-size:11px; color:var(--steel); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:-8px;}
+  form label{font-size:11px; color:var(--void); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:-8px;}
 
   /* ---------- pie de pagina ---------- */
   footer{
     border-top:1px solid var(--steel-line);
     padding:40px 0;
+    background:rgba(3, 20, 59, 0.88);
   }
   .footer-wrap{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;}
-  .footer-links{display:flex; gap:24px; font-size:13px; color:var(--steel);}
-  .footer-links a:hover{color:var(--arc);}
-  .copyright{font-size:12px; color:var(--steel);}
+  .footer-links{display:flex; gap:24px; font-size:13px; color:var(--void);}
+  .footer-links a:hover{color:var(--void);}
+  .copyright{font-size:12px; color:var(--void);}
 
   /* ---------- whatsapp boton ---------- */
   .wa-float{
@@ -439,28 +441,28 @@
     </div>
     <div class="services-grid">
       <div class="service-card plate reveal">
-        <div class="icon">⚙</div>
+      
         <h3>Instalaciones Electricas</h3>
         <p>descripcioooooooooooooon</p>
-        <div class="more">Más información →</div>
+       
       </div>
       <div class="service-card plate reveal">
-        <div class="icon">⚡</div>
+     
         <h3>Mantenimiento Industrial/General</h3>
         <p>descripciooooooooon</p>
-        <div class="more">Más información →</div>
+        
       </div>
       <div class="service-card plate reveal">
-        <div class="icon">🔧</div>
+        
         <h3>Paileria y Soldadura</h3>
         <p>descripciooooooooon</p>
-        <div class="more">Más información →</div>
+    
       </div>
       <div class="service-card plate reveal">
-        <div class="icon">📋</div>
+        
         <h3>ejemplooooo 4</h3>
         <p>descripcioooooooon</p>
-        <div class="more">Más información →</div>
+        
       </div>
     </div>
   </div>
@@ -487,8 +489,8 @@
     <div class="about-text reveal">
       <div class="eyebrow mono">NOSOTROS</div>
       <h2 style="font-size:30px; margin-bottom:18px;">Respaldo técnico para su operación</h2>
-      <p>[Aquí va la historia de tu empresa, cuándo inicia operaciones, qué la distingue, y a qué industrias sirve]</p>
-      <p>[aqui tambien puedes mencionar talleres, equipo y alcance geográfico]</p>
+      <p>Aquí va la historia de tu empresa</p>
+      <p>aqui tambien puedes mencionar lo que usas y asi</p>
     </div>
     <div class="cert-grid reveal">
       <div class="cert plate"><div class="title">Certificación de calidad</div></div>
@@ -553,7 +555,7 @@
   <div class="container">
     <div class="contact-panel plate reveal">
       <div class="contact-info">
-        <div class="eyebrow mono">CONTACTO</div>
+
         <h2>Cotice su próximo proyecto</h2>
         <p>Cuéntenos qué necesita y le responderemos con una propuesta técnica y económica.</p>
         <div class="contact-line"><div class="k mono">Teléfono</div><div class="v">+52 446 142 4788</div></div>
